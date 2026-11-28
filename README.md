@@ -37,4 +37,4 @@
 - [7] E. Coumans and Y. Bai, PyBullet, a Python module for physics simulation for games, robotics and machine learning, 2016-2024.
 
 ## AI Assistants and Tools
-- Antigravity AI Assistant (Google DeepMind): Used for formatting verification, mathematical OpenXML styling checks, and report structure validation. All code, simulation executions, and experimental evaluations were conducted and verified by the student.
+- Antigravity AI Assistant (Google DeepMind): Used for formatting verification.
