@@ -37,4 +37,4 @@
 - [7] E. Coumans and Y. Bai, PyBullet, a Python module for physics simulation for games, robotics and machine learning, 2016-2024.
 
 ## AI Assistants and Tools
-- None. All code implementation, simulation executions, and experimental evaluations were conducted and verified independently by the student.
+- None. All code implementation, simulation executions, and experimental evaluations were conducted and verified independently by the student. AI was used to report structure verification. 
